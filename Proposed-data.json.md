@@ -73,7 +73,9 @@ The following is a new format for `data.json`:
         },
         {
             "type": "text",
-            "data": "<h1>Johannes Ltd. Co.</h1>",
+            "data": {
+                "html": "<h1>Johannes Ltd. Co.</h1>"
+            },
             "options": {
                 "backgroundColor": "white"
             }
@@ -85,6 +87,8 @@ The following is a new format for `data.json`:
             "fontFamily": "Helvetica, Arial, sans-serif"
         },
         "variables": {
+            "colorPrimary": "orange",
+            "colorSecondary": "gold",
             "contentBackground": "white"
         }
     }
